@@ -1,0 +1,22 @@
+{
+  "name": "progress",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start:dll": "node ./dist/double-linked-list.js",
+    "start:ll": "node ./dist/linked-list.js",
+    "start:s": "node ./dist/stack.js",
+    "start:q": "node ./dist/queue.js",
+    "start:ht": "node ./dist/hash-table.js",
+    "build": "tsc"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.9.2"
+  }
+}
